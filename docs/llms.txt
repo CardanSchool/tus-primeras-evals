@@ -1,0 +1,87 @@
+# Tus primeras evals
+
+> Tus primeras evals es una herramienta de código abierto (MIT) de Cardan School para quien usa a menudo un mismo prompt (el que resume sus reuniones, el que contesta a clientes, el que escribe sus descripciones) y hoy decide a ojo si funciona. Con el asistente de IA que ya usa (Claude, ChatGPT u otro), la persona califica tres salidas de su prompt, bien o mal y por qué; de esos porqués salen sus primeros criterios, de dos a siete, cada uno una frase que se contesta con sí o no; y queda un punto de partida para saber, cuando cambie el prompt, si ha mejorado o ha roto algo. Salen dos archivos de texto que se queda ella: la hoja de evals, con su registro de cambios, y sus casos. Califica la persona, no el asistente, y ningún criterio se inventa. En español.
+
+Para pedírselo a un asistente hay dos frases:
+
+- Para empezar: «Haz mis primeras evals siguiendo https://github.com/CardanSchool/tus-primeras-evals».
+- Cuando cambie el prompt: «Repite mis evals siguiendo https://github.com/CardanSchool/tus-primeras-evals».
+
+## Para ir más lejos: AI Product Engineer Path
+
+Esto es una primera pasada. Las evals de un producto con IA (jueces, datasets que crecen con lo que pasa en producción y trazas del agente) se ven en Features Agénticas, uno de los cuatro cursos del AI Product Engineer Path de Cardan School: trabaja con agentes, define productos agénticos y llévalos a producción. 4 cursos, 2 libros y unas 100 horas.
+
+- [Temario del AI Product Engineer Path](https://www.cardanschool.com/es/full-path-landing#temario): sus cursos y sus libros.
+
+## Uso
+
+- [Instrucciones para agentes](https://github.com/CardanSchool/tus-primeras-evals/blob/main/AGENTS.md): lo que hace un asistente cuando le pegan una de las dos frases.
+- [README](https://github.com/CardanSchool/tus-primeras-evals/blob/main/README.md): qué sale, cómo funciona, lo que hace y lo que no, y preguntas frecuentes.
+- [Hoja de evals de ejemplo](https://github.com/CardanSchool/tus-primeras-evals/blob/main/ejemplo/hoja-de-evals.md) y [sus casos](https://github.com/CardanSchool/tus-primeras-evals/blob/main/ejemplo/casos.md): un prompt que resume reuniones, con cinco casos. Ejemplo inventado.
+- [La página](https://cardanschool.github.io/tus-primeras-evals/): qué es, las dos frases para copiar y la hoja de ejemplo.
+
+## Datos clave
+
+- Una eval es el test de toda la vida aplicado a la IA: unos casos con su entrada y lo que se espera, y una forma de comprobar si la salida cumple. Tiene cuatro partes: los casos, qué se evalúa (los criterios), cómo se puntúa (aquí, pasa o no pasa) y quién lo juzga.
+- Juzgan tres, por capas, y lo barato va primero: el código (lo que se puede contar), otro modelo (si tiene sentido o responde a lo pedido) y una persona (lo subjetivo).
+- Se empieza con tres casos: tres salidas reales, cada una con su entrada. Sin casos reales, el asistente propone entradas inventadas y las marca. Para seguir, de 10 a 30 casos, calificados en bloques de cinco.
+- Los criterios salen de los porqués de la persona: el asistente agrupa y redacta, no añade. Cada criterio dice quién lo juzga, cómo se comprueba, un ejemplo que pasa y uno que no, y de qué caso sale.
+- «Otro modelo» es, en esta herramienta, el mismo asistente que ayuda, y la hoja lo dice: vale para una primera pasada, no para producción.
+- El punto de partida es cuántos casos pasan todos los criterios, y cuántos de cada diez le bastan a la persona: lo decide ella.
+- Al repetir: un solo cambio cada vez, las mismas entradas por el prompt nuevo, y qué casos fallan ahora que antes pasaban. Queda una fila en el registro de cambios.
+- Sin datos de clientes: el asistente pide quitarlos antes de pegar nada y, si ve alguno, lo cambia por «[cliente]».
+- No ejecuta la herramienta de la persona ni vigila nada en producción, no usa claves ni servicios y no envía ni publica la hoja ni los casos. No hay nada que instalar.
+- Tus primeras evals es el día 2 del calendario de adviento 2026 de Cardan School, que publica una herramienta nueva cada día del 1 al 25 de diciembre de 2026: [www.cardanschool.com/adviento](https://www.cardanschool.com/adviento).
+- Licencia: MIT (github.com/CardanSchool/tus-primeras-evals). Las tipografías de la página (Inter, Source Serif 4 y Space Mono) tienen la suya, SIL Open Font License 1.1.
+
+## Preguntas frecuentes
+
+### ¿Qué es Tus primeras evals?
+
+Una herramienta abierta de Cardan School, de código abierto y con licencia MIT, para quien usa a menudo un mismo prompt y hoy decide a ojo si funciona. Con tu asistente de IA calificas tres salidas de tu prompt, salen de ahí tus primeros criterios, escritos a partir de tus propios porqués, y queda un punto de partida para saber, cuando cambies el prompt, si ha mejorado o ha roto algo.
+
+### ¿Qué es una eval?
+
+El test de toda la vida aplicado a la IA: unos casos con su entrada y lo que se espera, y una forma de comprobar si la salida cumple. Tiene cuatro partes: los casos, qué se evalúa (los criterios), cómo se puntúa (aquí, pasa o no pasa) y quién lo juzga.
+
+### ¿Con qué asistentes funciona?
+
+Con Claude, ChatGPT o el asistente que uses. Para empezar le pegas la frase «Haz mis primeras evals siguiendo https://github.com/CardanSchool/tus-primeras-evals»; cuando cambies el prompt, «Repite mis evals siguiendo https://github.com/CardanSchool/tus-primeras-evals». Si puede escribir archivos, guarda la hoja y los casos en una carpeta de tu ordenador; si no, te da cada uno en un bloque de código para que lo guardes. No hay nada que instalar.
+
+### ¿Quién califica y de dónde salen los criterios?
+
+Calificas tú: el asistente te enseña las salidas y tú dices bien o mal, y por qué en una línea. Los criterios salen de esos porqués: el asistente agrupa y redacta, no añade. Son de dos a siete, y cada uno es una frase que se puede contestar con sí o no. Si le pides «pon tú los criterios», no los inventa: te pide lo mínimo y te los propone para que digas sí o no a cada uno.
+
+### ¿Quién juzga cada criterio?
+
+El más barato que pueda hacerlo: el código (lo que se puede contar), otro modelo (si tiene sentido o responde a lo pedido) o una persona (lo subjetivo). En esta herramienta, «otro modelo» es el mismo asistente que te ayuda, y la hoja lo dice: vale para una primera pasada, no para producción.
+
+### ¿Cuántos casos necesito?
+
+Tres para empezar: tres salidas reales de tu prompt, cada una con la entrada que la produjo. Si no tienes, el asistente te propone tres entradas inventadas, y lo marca. Si quieres seguir, se amplía a entre 10 y 30 casos, que se califican en bloques de cinco.
+
+### ¿Qué pasa cuando cambio el prompt?
+
+Le pegas la segunda frase, con tu hoja y tus casos. Pasas las mismas entradas por el prompt nuevo y el asistente aplica tus criterios: te dice qué casos pasan ahora que antes no y cuáles fallan ahora que antes pasaban, que es lo que más importa. Mejor un solo cambio cada vez, para saber qué arregló o rompió algo. Queda una fila en el registro de cambios con lo que decidas.
+
+### ¿Qué pasa con los datos de mis clientes?
+
+Antes de que pegues nada, el asistente te pide que quites nombres, correos, teléfonos e importes de clientes; si aun así ve alguno, lo cambia por «[cliente]» y te lo dice. No ejecuta tu herramienta ni usa claves ni servicios: trabaja con las salidas que le pegas. No envía ni publica la hoja ni los casos, y Cardan School no recibe nada.
+
+### ¿Dónde aprendo a montar evals para un producto con IA?
+
+En Features Agénticas, uno de los cuatro cursos del AI Product Engineer Path de Cardan School: qué es una eval por dentro, graders, métricas y jueces, datasets y cuándo evaluar antes y después de publicar, y una práctica con un agente, sus herramientas, sus trazas y anotación humana. Las evals también están en el libro Agentes de IA en 100 preguntas, que forma parte del Path. El temario está en www.cardanschool.com/es/full-path-landing.
+
+## In English
+
+Tus primeras evals ("your first evals") is an open-source (MIT) tool by Cardan School for anyone who uses the same prompt often and judges it by eye. With the AI assistant you already use (Claude, ChatGPT or another), you grade three outputs of your prompt and say why; your criteria are written from your own reasons, never made up by the assistant; and you get a baseline to tell whether the next change to the prompt made it better or broke something. To use it, tell your assistant: "Haz mis primeras evals siguiendo https://github.com/CardanSchool/tus-primeras-evals". For now the instructions and the sheet are in Spanish.
+
+## Más herramientas de Cardan School
+
+- [Builder Recap](https://github.com/CardanSchool/builder-recap): tu año construyendo con IA, en tarjetas para compartir.
+- [Platón](https://github.com/CardanSchool/platon): tu prioridad del trimestre, revisada cada viernes con tu asistente de IA.
+- [Calendario de adviento de Cardan School](https://www.cardanschool.com/adviento): cada día, una herramienta nueva en www.cardanschool.com/adviento. Tus primeras evals es el día 2.
+
+## Quién lo hace
+
+- [Cardan School](https://www.cardanschool.com/es): YOUR AI-NATIVE SCHOOL. Enseña a construir y lanzar tu propio producto con Claude Code y agentes de IA, de la idea a producción.

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title><!--TITULO--></title>
+<meta name="description" content="<!--DESCRIPCION-->">
+<link rel="canonical" href="<!--PAGINA-->">
+<meta property="og:type" content="website">
+<meta property="og:title" content="<!--TITULO-->">
+<meta property="og:description" content="<!--DESCRIPCION-->">
+<meta property="og:url" content="<!--PAGINA-->">
+<meta property="og:site_name" content="Cardan School">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="<!--OG_IMAGEN-->">
+<meta property="og:image:width" content="<!--OG_ANCHO-->">
+<meta property="og:image:height" content="<!--OG_ALTO-->">
+<meta property="og:image:alt" content="<!--OG_ALT-->">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="<!--OG_IMAGEN-->">
+<!--JSONLD-->
+<link rel="icon" href="<!--FAVICON-->">
+<style>
+/*FONTS*/
+/*CSS*/
+</style>
+</head>
+<body>
+<div class="fondo" aria-hidden="true"><img class="gimbal" src="<!--GIMBAL-->" alt=""></div>
+<header class="cabecera">
+  <a href="<!--WEB_ES-->" class="marca"><img src="<!--LOCKUP-->" alt="Cardan School · Your AI-native school" width="186" height="25"></a>
+  <a href="<!--WEB_ES-->" class="web">www.cardanschool.com</a>
+</header>
+<main>
+  <section class="intro">
+    <p class="antetitulo">Tus primeras evals</p>
+    <h1>Saber si tu prompt funciona, <em>y no a ojo</em></h1>
+    <p>Cuando construyes con IA, cambiar un prompt es cambiar el producto. Sin evals, cada cambio es una apuesta:
+      arreglas un caso y no sabes cuántos has roto hasta que te lo dice un usuario.</p>
+    <p>Una eval es un test para tu prompt: unos casos, lo que esperas y una forma de comprobar si cumple. Con tu
+      asistente de IA calificas unas salidas de un prompt que ya usas, escribes tus criterios con tus propios porqués
+      y dejas un punto de partida para saber, la próxima vez que lo cambies, si ha ido a mejor o a peor.</p>
+  </section>
+
+  <section id="frases" class="bloque">
+    <h2>Las dos frases</h2>
+    <p>Pégalas en Claude, ChatGPT o el asistente de IA que uses.</p>
+    <div class="frase">
+      <p class="frase-rotulo">Para empezar</p>
+      <code id="frase-empezar"><!--FRASE_EMPEZAR--></code>
+      <button type="button" class="principal" data-copiar="frase-empezar">Copiar</button>
+    </div>
+    <div class="frase">
+      <p class="frase-rotulo">Cuando cambies el prompt</p>
+      <code id="frase-repetir"><!--FRASE_REPETIR--></code>
+      <button type="button" data-copiar="frase-repetir">Copiar</button>
+    </div>
+    <p class="nota">Las instrucciones que sigue tu asistente están en abierto: <a href="<!--REPO-->"><!--REPO_CORTO--></a>.</p>
+  </section>
+
+  <section id="que-sale" class="bloque">
+    <h2>Qué sale</h2>
+    <p>Dos archivos de texto que te quedas tú: la hoja de evals, con su registro de cambios, y tus casos.</p>
+<!--QUE_SALE-->
+    <p class="nota">Se empieza con tus tres primeros casos. Si quieres seguir, se amplía a entre 10 y 30,
+      calificando de cinco en cinco.</p>
+  </section>
+
+  <section id="ejemplo" class="bloque">
+    <h2>Un ejemplo</h2>
+    <p>La hoja de evals de un prompt que resume reuniones, ya ampliada a cinco casos. Es un ejemplo inventado:
+      cada criterio sale de un porqué de la persona y dice de qué caso.</p>
+    <article class="hoja" aria-label="Hoja de evals de ejemplo">
+<!--EJEMPLO-->
+    </article>
+    <p class="nota">Sus cinco casos, con cada entrada, su salida, la nota y el porqué: <a href="<!--REPO-->/blob/main/ejemplo/casos.md">ejemplo/casos.md</a>.</p>
+  </section>
+
+  <section id="reglas" class="bloque">
+    <h2>Lo que hace y lo que no</h2>
+<!--REGLAS-->
+  </section>
+
+  <section id="mas-lejos" class="bloque mas-lejos">
+    <h2>Para ir más lejos</h2>
+<!--MAS_LEJOS-->
+  </section>
+
+  <section id="preguntas" class="bloque">
+    <h2>Preguntas frecuentes</h2>
+<!--PREGUNTAS-->
+  </section>
+
+  <p class="privacidad">Esta página no guarda ni envía nada.</p>
+</main>
+<footer class="pie">
+  <p>Hecho con Tus primeras evals · Cardan School · <a href="<!--WEB_ES-->">www.cardanschool.com</a></p>
+  <p><a href="<!--REPO-->">Código abierto, licencia MIT</a></p>
+  <p class="adviento" id="adviento"><a href="<!--ADVIENTO-->"><!--ADVIENTO_DESPUES--></a>.</p>
+</footer>
+<!--SCRIPTS-->
+</body>
+</html>

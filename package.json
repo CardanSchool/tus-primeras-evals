@@ -1,0 +1,29 @@
+{
+  "name": "tus-primeras-evals",
+  "version": "0.1.0",
+  "description": "Califica unas salidas de tu prompt, escribe tus criterios con tus porqués y deja un punto de partida para cada cambio.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/tus-primeras-evals#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CardanSchool/tus-primeras-evals.git"
+  },
+  "keywords": [
+    "evals",
+    "evaluacion",
+    "prompts",
+    "ai-agents",
+    "agents-md",
+    "no-dependencies"
+  ],
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test"
+  }
+}
